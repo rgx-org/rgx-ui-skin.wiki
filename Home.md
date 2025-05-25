@@ -1,1 +1,2 @@
-Notes about files and what they do...
+Items not skinable in user skins:
+* login_interface
