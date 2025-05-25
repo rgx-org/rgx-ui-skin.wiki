@@ -1,4 +1,4 @@
-```colorchip.bmp`` controls a bunch of ad-hoc colors that seem selected at random sometimes. Here is a description of what they are from what I could tell. 1 is the topleft most item in the palette.
+```colorchip.bmp``` controls a bunch of ad-hoc colors that seem selected at random sometimes. Here is a description of what they are from what I could tell. 1 is the topleft most item in the palette.
 
 1. Background of these items: 
     * Settings window (including tab bar)
