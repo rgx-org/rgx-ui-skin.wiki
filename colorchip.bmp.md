@@ -10,10 +10,18 @@
     * Equipment tab bar only
     * Party window
     * Friend window (not including the 2 static bmps in the top right and bottom right corner)
+    * Shopping menu and shopping cart
+    * Top and bottom background margins between NPC dialog options and the window frame
+    * Small background strip in the little popup window that shows the ATK and DEF stats in the shop
+    * Items/skill description windows
+    * Pull down menus
+    * Quantity window when purchasing from shop (the frames are large though, so this is only small strip in the middle)
 1. These items:
     * Party members in the party window on hover
     * Outline around items in the command list on hover
     * Selected *enabled* item in skill window
+    * Selected item in shop
+    * Free text selection background. (When you select text with click and drag or CTRL+A)
     * Missing emblem in guild window (and also transparency background for transparent emblems maybe?)
 1. These items:
     * Selected *disabled* skill in skill window
