@@ -1,0 +1,45 @@
+```colorchip.bmp`` controls a bunch of ad-hoc colors that seem selected at random sometimes. Here is a description of what they are from what I could tell. 1 is the topleft most item in the palette.
+
+1. Background of these items: 
+    * Settings window (including tab bar)
+    * Inventory (only the portion not taken up by the actual items... it makes an L shape)
+    * ESC menu
+    * Guild window
+    * Command list
+    * Shortcut list
+    * Equipment tab bar only
+    * Party window
+    * Friend window (not including the 2 static bmps in the top right and bottom right corner)
+1. These items:
+    * Party members in the party window on hover
+    * Outline around items in the command list on hover
+    * Selected *enabled* item in skill window
+    * Missing emblem in guild window (and also transparency background for transparent emblems maybe?)
+1. These items:
+    * Selected *disabled* skill in skill window
+    * Background of the tab bar in guild window
+1. Selected passive skill in skill window
+1. ??
+1. ??
+1. Outline around exp bars
+1. Background of exp bars
+1. Exp bars
+1. Outline around pull down menus (top, left, bottom straight pixels only. does not include the rounded corners)
+1. ??
+1. These items:
+    * Background of guild tabs themselves
+    * Border of the grids in the guild tabs
+    * Background of the alliances and antagonists lists
+    * Outline of these windows: 
+        * Guild [left, right]
+        * ESC [left, right, bottom]
+        * Settings [left, right]
+        * Shortcut [left, right]
+        * BM [left, right, bottom]
+        * Some message boxes [left, right, bottom]
+    * The little line on the left that connects the tab bar to the bottom in the "Command list" window 
+1. ??
+1. ??
+1. ??
+1. ??
+1. ??
