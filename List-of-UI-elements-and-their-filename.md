@@ -1,3 +1,69 @@
+```colorchip.bmp```
+* Basic palette for some UI elements
+* Documented here: [[colorchip.bmp]]
+
+```scroll0bar_down.bmp```
+* Vertical scroll bar
+* Bottommost 4 pixels
+
+```scroll0bar_mid.bmp```
+* Vertical scroll bar
+* Middle 4 pixels
+* These are repeated for the length of the scroll bar
+* The bottom most pixels will be truncated if it's too long
+
+```scroll0bar_up.bmp```
+* Vertical scroll bar
+* Topmost 4 pixels
+
+```scroll0down.bmp```
+* Vertical scroll bar
+* Bottom anchor, the down arrow scroll button
+
+```scroll0mid.bmp```
+* Vertical scroll bar
+* Background of the scroll bar
+* Pattern repeats itself for the length of the scroll bar
+* Bottom most pixels will be truncated if it's too long
+
+```scroll0up.bmp```
+* Vertical scroll bar
+* Top anchor, the up arrow scroll button
+
+```scroll1bar_left.bmp```
+* Horizontal scroll bar
+* Left-most 4 pixels
+
+```scroll1bar_mid.bmp```
+* Horizontal scroll bar
+* Middle 4 pixels
+* These are repeated for the length of the scroll bar
+* The bottom most pixels will be truncated if it's too long
+* This is not used for the volume sliders in the settings window. Only the _left and _right are used.
+
+```scroll1bar_right.bmp```
+* Horizontal scroll bar
+* Right-most 4 pixels
+
+```scroll1left.bmp```
+* Horizontal scroll bar
+* Left anchor, the left arrow scroll button
+
+```scroll1mid.bmp```
+* Horizontal scroll bar
+* Background of the scroll bar
+* Pattern repeats itself for the length of the scroll bar
+* CAUTION: weird things happen in the volume sliders - the rightmost 1/6th sometimes skips the rightmost column of pixels ??
+
+```scroll1right.bmp```
+* Horizontal scroll bar
+* Right anchor, the right arrow scroll button
+
+
+```basic_interface/arw_right.bmp```
+* Status window button to raise stats
+* _??may be used for other items??_
+
 ```basic_interface/basewin_bg2.bmp```
 * Basic Information window
 * Titlebar in the image has no effect (titlebar_*.bmp)
@@ -20,6 +86,44 @@
 
 ```basic_interface/statwin_bg.bmp```
 * Status window body
+
+```basic_interface/sys_base_off.bmp```
+* Top left button for most windows
+* Doesn't appear to do anything
+* This is when the button is not clicked
+* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
+
+```basic_interface/sys_base_on.bmp```
+* Top left button for most windows
+* Doesn't appear to do anything
+* This is when the button is hovered over or clicked
+* CAUTION: if there are pixels that are drawn in **this** variant that are not drawn (transparent magenta) in the ```_off``` variant, they will stay drawn when not hovered over anymore
+
+```basic_interface/sys_close_off.bmp```
+* Top right button for most windows
+* Will close the window when clicked
+* This is when the button is not clicked
+* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
+
+```basic_interface/sys_close_on.bmp```
+* Top right button for most windows
+* Will close the window when clicked
+* This is when the button is hovered over or clicked
+* CAUTION: if there are pixels that are drawn in **this** variant that are not drawn (transparent magenta) in the ```_off``` variant, they will stay drawn when not hovered over anymore
+
+```basic_interface/sys_mini_off.bmp```
+* Top second from the right button for most windows
+* Is only displayed if the window can be minimized
+* Will collapse/minimize the window when clicked
+* This is when the button is not clicked
+* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
+
+```basic_interface/sys_mini_on.bmp```
+* Top second from the right button for most windows
+* Is only displayed if the window can be minimized
+* Will collapse/minimize the window when clicked
+* This is when the button is hovered over or clicked
+* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
 
 ```basic_interface/titlebar_fix.bmp```
 * Titlebar background
