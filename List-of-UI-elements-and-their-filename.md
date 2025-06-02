@@ -2,6 +2,20 @@
 * Basic palette for some UI elements
 * Documented here: [[colorchip.bmp]]
 
+```esc_XXXx.bmp```
+* Buttons in the ESC menu
+  * ```a``` is standard variant
+  * ```b``` is hover variant
+  * ```c``` is pressed down variant
+* ```001``` Game Settings
+* ```01``` Character Select
+* ```02``` Return to game
+* ```05``` Resurrection <game specific>
+* ```08``` Battlemode shortcut settings
+* ```09``` Exit to Windows
+* ```10``` Return to last save point
+
+
 ```scroll0bar_down.bmp```
 * Vertical scroll bar
 * Bottommost 4 pixels
@@ -58,6 +72,13 @@
 ```scroll1right.bmp```
 * Horizontal scroll bar
 * Right anchor, the right arrow scroll button
+
+```shortcut_1_bts.bmp```
+* Hotkey bar variant toggle, first variant selected
+
+```shortcut_2_bts.bmp```
+* Hotkey bar variant toggle, second variant selected
+
 
 
 ```basic_interface/arw_right.bmp```
