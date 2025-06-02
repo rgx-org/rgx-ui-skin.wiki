@@ -92,12 +92,18 @@
 
 ```basic_interface/btnbar_(left|mid|right)X.bmp```
 * Bottom border of the Inventory and Game Settings windows
-  * No trailing number is the inventory window
-  * Trailing ```2``` is for the Game Settings window
+  * No trailing number is for:
+    * Inventory window
+    * Party window
+    * Chat window (although it's covered up by the input/text bar)
+  * Trailing ```2``` is for 
+    * Game Settings window
+    * Join/Create guild dialog and the guild recruitment list, as well as the guild information window
 * ```left``` is for the bottom left
 * ```mid``` is the middle spread, it repeats for the width of the window
 * ```right``` is for the bottom right hand corner
-  * CAUTION: this is often clipped by the previous mid-tile. 
+  * This is mostly obscured by the resize window handle
+  * CAUTION: this is often clipped by the previous mid-tile. ©
   * This is not displayed on the Game Settings window or rather the first column of pixels is displayed only.
 
 
