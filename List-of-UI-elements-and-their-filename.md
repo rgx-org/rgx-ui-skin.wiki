@@ -90,6 +90,17 @@
 * Titlebar in the image has no effect (titlebar_*.bmp)
 * Empty HP/SP bar area has no effect (gze_bg1.bmp)
 
+```basic_interface/btnbar_(left|mid|right)X.bmp```
+* Bottom border of the Inventory and Game Settings windows
+  * No trailing number is the inventory window
+  * Trailing ```2``` is for the Game Settings window
+* ```left``` is for the bottom left
+* ```mid``` is the middle spread, it repeats for the width of the window
+* ```right``` is for the bottom right hand corner
+  * CAUTION: this is often clipped by the previous mid-tile. 
+  * This is not displayed on the Game Settings window or rather the first column of pixels is displayed only.
+
+
 ```basic_interface/gze_bg1.bmp```
 * Background for HP/SP bars in the Basic Information window
 
