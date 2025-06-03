@@ -126,6 +126,14 @@
 * Background for the inventory window, left-side and right-side
 * Pattern repeats, however caution on the bottom right hand corner. Weird stuff happens there.
 
+```basic_interface/itemwin_mid.bmp```
+* Background for the actual item in the inventory window
+* Item tiles for each item slot in the inventory window.
+
+```basic_interface/new_item.bmp```
+* Background for the "new" items in the inventory window
+* Item tiles for each "new" item slot in the inventory window
+
 ```basic_interface/statwin_bg.bmp```
 * Status window body
 
