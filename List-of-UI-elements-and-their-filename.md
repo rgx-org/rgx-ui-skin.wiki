@@ -123,7 +123,7 @@
 * Right-most 4 pixels
 
 ```basic_interface/itemwin_(left|right).bmp```
-* Background for the inventory window, left-side and right-side
+* Background for the inventory window and shop windows: left-side and right-side
 * Pattern repeats, however caution on the bottom right hand corner. Weird stuff happens there.
 
 ```basic_interface/itemwin_mid.bmp```
