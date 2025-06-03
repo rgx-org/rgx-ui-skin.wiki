@@ -122,12 +122,17 @@
 * HP/SP progress bar for actual value in the Basic Information window
 * Right-most 4 pixels
 
+```basic_interface/itemwin_(left|right).bmp```
+* Background for the inventory window, left-side and right-side
+* Pattern repeats, however caution on the bottom right hand corner. Weird stuff happens there.
+
 ```basic_interface/statwin_bg.bmp```
 * Status window body
 
 ```basic_interface/sys_base_off.bmp```
 * Top left button for most windows
 * Doesn't appear to do anything
+* CAUTION: **is actually the 2 buttons in the chat box**
 * This is when the button is not clicked
 * CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
 
