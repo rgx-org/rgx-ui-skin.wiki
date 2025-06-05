@@ -50,4 +50,4 @@
 1. ??
 1. ??
 1. ??
-1. ??
+1. Background of the FAV tab in Inventory window (like 1. it is the L shaped border thing)
