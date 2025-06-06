@@ -1,3 +1,6 @@
+```btn_resize.bmp```
+* Window resize handle shown in bottom right of resizable windows
+
 ```colorchip.bmp```
 * Basic palette for some UI elements
 * Documented here: [[colorchip.bmp]]
@@ -16,70 +19,17 @@
 * ```10``` Return to last save point
 
 
-```scroll0bar_down.bmp```
-* Vertical scroll bar
-* Bottommost 4 pixels
+```scroll(0|1)bar_(down|up|left|right|mid).bmp```
+* These are for the vertical (```0```) and horizontal (```1```) scroll bars
+* Non-```mid``` is the 4 edge-most pixels
+* ```mid``` is the middle 4 pixels repeating. The bottom-most (for vertical) or right-most (for horizontal) pixels will be truncated if it doesn't align perfectly with scroll size including edge-most sprites.
+  * This is not used for the volume sliders in the settings window. Only the ```_left``` and ```_right``` are used.
 
-```scroll0bar_mid.bmp```
-* Vertical scroll bar
-* Middle 4 pixels
-* These are repeated for the length of the scroll bar
-* The bottom most pixels will be truncated if it's too long
+```scroll(0|1)(down|up|left|right|mid).bmp```
+* Vertical (```0```) and horizontal (```1```) scroll "anchor" buttons (and scroll background ```mid```). The buttons used to scroll up, down, left, right when not clicking and dragging the bar itself.
 
-```scroll0bar_up.bmp```
-* Vertical scroll bar
-* Topmost 4 pixels
-
-```scroll0down.bmp```
-* Vertical scroll bar
-* Bottom anchor, the down arrow scroll button
-
-```scroll0mid.bmp```
-* Vertical scroll bar
-* Background of the scroll bar
-* Pattern repeats itself for the length of the scroll bar
-* Bottom most pixels will be truncated if it's too long
-
-```scroll0up.bmp```
-* Vertical scroll bar
-* Top anchor, the up arrow scroll button
-
-```scroll1bar_left.bmp```
-* Horizontal scroll bar
-* Left-most 4 pixels
-
-```scroll1bar_mid.bmp```
-* Horizontal scroll bar
-* Middle 4 pixels
-* These are repeated for the length of the scroll bar
-* The bottom most pixels will be truncated if it's too long
-* This is not used for the volume sliders in the settings window. Only the _left and _right are used.
-
-```scroll1bar_right.bmp```
-* Horizontal scroll bar
-* Right-most 4 pixels
-
-```scroll1left.bmp```
-* Horizontal scroll bar
-* Left anchor, the left arrow scroll button
-
-```scroll1mid.bmp```
-* Horizontal scroll bar
-* Background of the scroll bar
-* Pattern repeats itself for the length of the scroll bar
-* CAUTION: weird things happen in the volume sliders - the rightmost 1/6th sometimes skips the rightmost column of pixels ??
-
-```scroll1right.bmp```
-* Horizontal scroll bar
-* Right anchor, the right arrow scroll button
-
-```shortcut_1_bts.bmp```
-* Hotkey bar variant toggle, first variant selected
-
-```shortcut_2_bts.bmp```
-* Hotkey bar variant toggle, second variant selected
-
-
+```shortcut_(1|2)_bts.bmp```
+* Hotkey bar variant toggle. Either first (```1```) or second (```2```) selected.
 
 ```basic_interface/arw_right.bmp```
 * Status window button to raise stats
@@ -89,6 +39,11 @@
 * Basic Information window
 * Titlebar in the image has no effect (titlebar_*.bmp)
 * Empty HP/SP bar area has no effect (gze_bg1.bmp)
+
+```basic_interface/battle_option(2)_(a|b).bmp```
+* ```_a``` suffix is used for new chat tab
+* ```_b``` suffix is used for what is displayed in that chat tab
+* ```2``` is used for hover, while no digit is used for base/non-hover state 
 
 ```basic_interface/btnbar_(left|mid|right)X.bmp```
 * Bottom border of the Inventory and Game Settings windows
@@ -106,21 +61,25 @@
   * CAUTION: this is often clipped by the previous mid-tile. ©
   * This is not displayed on the Game Settings window or rather the first column of pixels is displayed only.
 
+```basic_interface/dialog_gb.bmp```
+* Background for the chat input bar
+
+```basic_interface/dialog_btn(0|1|2).bmp```
+* Button used for bringing up the recent private message list in the chat bar.
+* ```0``` for base state, ```1``` for hover, and ```2``` for pressed.
+
+```basic_interface/dialog_mid.bmp```
+* unsure.
+
+```basic_interface/equipwin_bg2.bmp```
+* Equip window
 
 ```basic_interface/gze_bg1.bmp```
 * Background for HP/SP bars in the Basic Information window
 
-```basic_interface/gzeblue_left.bmp```
+```basic_interface/gzeblue_(left|mid|right).bmp```
 * HP/SP progress bar for actual value in the Basic Information window
-* Left-most 4 pixels
-
-```basic_interface/gzeblue_mid.bmp```
-* HP/SP progress bar for actual value in the Basic Information window
-* Middle column of pixels which is stretched to fill
-
-```basic_interface/gzeblue_right.bmp```
-* HP/SP progress bar for actual value in the Basic Information window
-* Right-most 4 pixels
+* Edge-most 4 pixels. ```mid``` is the middle single column of pixels which is stretched to fill.
 
 ```basic_interface/itemwin_(left|right).bmp```
 * Background for the inventory window and shop windows: left-side and right-side
@@ -137,57 +96,31 @@
 ```basic_interface/statwin_bg.bmp```
 * Status window body
 
-```basic_interface/sys_base_off.bmp```
-* Top left button for most windows
-* Doesn't appear to do anything
-* CAUTION: **is actually the 2 buttons in the chat box**
-* This is when the button is not clicked
-* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
+```basic_interface/sys_(base|close|mini)_(off|on).bmp```
+* Buttons in the title bar for most windows (top left and the two top right buttons)
+* ```off``` is the base state, when not clicked or hovered.
+* ```on``` is the hover over and pressed state.
+* ```base``` the top left, doesn't appear to do anything
+  * CAUTION: **is actually the 2 buttons in the chat box**
+* ```close``` the top right-most, this will close the window when clicked
+* ```mini``` the top second-right-most, this will minimize the window when clicked
+* CAUTION: if there are pixels that are drawn in the ```on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
 
-```basic_interface/sys_base_on.bmp```
-* Top left button for most windows
-* Doesn't appear to do anything
-* This is when the button is hovered over or clicked
-* CAUTION: if there are pixels that are drawn in **this** variant that are not drawn (transparent magenta) in the ```_off``` variant, they will stay drawn when not hovered over anymore
-
-```basic_interface/sys_close_off.bmp```
-* Top right button for most windows
-* Will close the window when clicked
-* This is when the button is not clicked
-* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
-
-```basic_interface/sys_close_on.bmp```
-* Top right button for most windows
-* Will close the window when clicked
-* This is when the button is hovered over or clicked
-* CAUTION: if there are pixels that are drawn in **this** variant that are not drawn (transparent magenta) in the ```_off``` variant, they will stay drawn when not hovered over anymore
-
-```basic_interface/sys_mini_off.bmp```
-* Top second from the right button for most windows
-* Is only displayed if the window can be minimized
-* Will collapse/minimize the window when clicked
-* This is when the button is not clicked
-* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
-
-```basic_interface/sys_mini_on.bmp```
-* Top second from the right button for most windows
-* Is only displayed if the window can be minimized
-* Will collapse/minimize the window when clicked
-* This is when the button is hovered over or clicked
-* CAUTION: if there are pixels that are drawn in the ```_on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
-
-```basic_interface/titlebar_fix.bmp```
+```basic_interface/titlebar_(fix|left|mid|right).bmp```
 * Titlebar background
-* Status and Equip window only
+* ```fix``` is used for Status and Equip window only
+* ```left``` and ```right``` are for the edge-most 12 pixels, where ```mid``` is for the middle portion, repeating.
 
-```basic_interface/titlebar_left.bmp```
-* Titlebar background
-* Leftmost 12 pixels
+```basic_interface/bt_itemdeal_lock_(on|off)(_over|_press)```
+* Button used for locking/unlocking item trading. Has hover and pressed variants for both on and off states.
 
-```basic_interface/titlebar_mid.bmp```
-* Titlebar background
-* Middle portion
+```basic_interface/bt_sort(_over|_press)```
+* Button used for sorting inventory. Has hover (```_over```) and pressed (```_press```) states.
 
-```basic_interface/titlebar_right.bmp```
-* Titlebar background
-* Rightmost 12 pixels
+```basic_interface/itemwin_(mid|new)_lock```
+* Background for items in the "fav" tab. ```mid``` is the default background, while ```new``` is used for new items.
+
+
+
+
+
