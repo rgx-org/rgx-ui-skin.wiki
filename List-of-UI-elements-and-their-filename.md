@@ -61,6 +61,13 @@
   * CAUTION: this is often clipped by the previous mid-tile. ©
   * This is not displayed on the Game Settings window or rather the first column of pixels is displayed only.
 
+```basic_interface/chatmode_(off|on).bmp```
+* Button used in the chat window to turn off/on the input box.
+
+```basic_interface/chatwin.bmp```
+* Background used for the create chatroom window, along with the text descriptions.
+* This is an indexed color bitmap originally in game, however the game will load an 24bit RGB bitmap just fine instead.
+
 ```basic_interface/dialog_gb.bmp```
 * Background for the chat input bar
 
