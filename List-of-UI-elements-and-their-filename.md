@@ -1,9 +1,17 @@
+### Notes
+* CAUTION: for items that have hover/click states, if you draw (make non-transparent) in an area on the hover/click state that isn't drawn in the normal (non-hover, non-click) state, then you those pixels will remain drawn.
+
+### Files
 ```btn_resize.bmp```
 * Window resize handle shown in bottom right of resizable windows
 
 ```colorchip.bmp```
 * Basic palette for some UI elements
 * Documented here: [[colorchip.bmp]]
+
+```checkbox_(0|1).bmp```
+* Checkbox sprites. Checkboxes are mainly used in the settings window.
+* ```0``` is empty, ```1``` is checked.
 
 ```esc_XXXx.bmp```
 * Buttons in the ESC menu
@@ -30,6 +38,12 @@
 
 ```shortcut_(1|2)_bts.bmp```
 * Hotkey bar variant toggle. Either first (```1```) or second (```2```) selected.
+
+```sysbox_(bg|ld|lm|lu|md|mu|rd|rm|ru).bmp```
+* Collections popup border and background
+* ```_bg``` is the background below the item picture and where the "preview" button is.
+* The rest are the various border tiles.
+* CAUTION: By default, the "Collections" main window (```collection_bg.bmp```) contains the border for this image, however this is actually drawn on top of the ```sysbox_``` edges. So if you have ```sysbox_``` edges that extend beyond the ```collection_bg``` border, they will be visible in addition to the border of the ```collection_bg``` (that is, if you choose to have a border on the ```collections_bg```)
 
 ```basic_interface/arw_right.bmp```
 * Status window button to raise stats
@@ -100,6 +114,14 @@
 * Background for the "new" items in the inventory window
 * Item tiles for each "new" item slot in the inventory window
 
+```basic_interface/skill_(botbar|upbar)_(left|mid|right).bmp```
+* Top (```upbar```) and bottom (```botbar```) borders for the skill window.
+* CAUTION: It appears you cannot skin the side borders of the skill window.
+
+```basic_interface/skill_up_(a|b|c).bmp```
+* The level up button in the skill window.
+* ```a``` is normal state, ```b``` is hover state and ```c``` is click state.
+
 ```basic_interface/statwin_bg.bmp```
 * Status window body
 
@@ -113,21 +135,45 @@
 * ```mini``` the top second-right-most, this will minimize the window when clicked
 * CAUTION: if there are pixels that are drawn in the ```on``` variant that are not drawn (transparent magenta) in **this** variant, they will stay drawn when not hovered over anymore
 
+```basic_interface/sysbox_comparison_(bg|ld|lm|lu|md|mu|rd|rm|ru).bmp```
+* Border and background for the "equipped" comparison popup.
+* ```bg``` is the background sprite used below the item picture, where the preview button is
+* The rest are used for the border sprites
+* CAUTION: Same caution as the sysbox_ warning regarding borders.
+
+```basic_interface/sysboxs_(ld|lu|rd|ru).bmp```
+* Border for pull down menus
+
 ```basic_interface/titlebar_(fix|left|mid|right).bmp```
 * Titlebar background
 * ```fix``` is used for Status and Equip window only
 * ```left``` and ```right``` are for the edge-most 12 pixels, where ```mid``` is for the middle portion, repeating.
 
-```basic_interface/bt_itemdeal_lock_(on|off)(_over|_press)```
-* Button used for locking/unlocking item trading. Has hover and pressed variants for both on and off states.
+```basic_interface/txtbox_btn_(a|b|c).bmp```
+* Pull down button sprites
+* ```a``` is normal state, ```b``` is hover and ```c``` is click.
 
-```basic_interface/bt_sort(_over|_press)```
-* Button used for sorting inventory. Has hover (```_over```) and pressed (```_press```) states.
-
-```basic_interface/itemwin_(mid|new)_lock```
+```inventory/itemwin_(mid|new)_lock```
 * Background for items in the "fav" tab. ```mid``` is the default background, while ```new``` is used for new items.
 
+```inventory/bt_itemdeal_lock_(on|off)(_over|_press)```
+* Button used for locking/unlocking item trading. Has hover and pressed variants for both on and off states.
+
+```inventory/bt_sort(_over|_press)```
+* Button used for sorting inventory. Has hover (```_over```) and pressed (```_press```) states.
 
 
+```minimap/i_(mini|minus|object|plus|viewon)_(1|2|3).bmp```
+* Buttons in the minimap window
+* ```1``` is normal state, ```2``` is hover, ```3``` is click
+* ```mini``` is the button that shows the map window
+* ```minus``` is zoom out
+* ```object``` is the "Show information" magnifier button.
+* ```plus``` is zoom in
+* ```viewon``` is the "world map" button.
 
+
+```renewalparty/img_friend(1|2).bmp```
+* Background overlay pictures used in the friend window.
+* ```1``` is the image in the top right, and ```2``` is the image used in the bottom right.
 
