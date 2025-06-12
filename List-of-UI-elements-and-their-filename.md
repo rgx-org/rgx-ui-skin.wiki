@@ -1,5 +1,5 @@
 ### Notes
-* CAUTION: for items that have hover/click states, if you draw (make non-transparent) in an area on the hover/click state that isn't drawn in the normal (non-hover, non-click) state, then you those pixels will remain drawn.
+* CAUTION: for items that have hover/click states, if you draw (make non-transparent) in an area on the hover/click state that isn't drawn in the normal (non-hover, non-click) state, then those pixels will remain drawn.
 
 ### Files
 ```btn_resize.bmp```
