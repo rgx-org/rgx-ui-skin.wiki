@@ -122,6 +122,9 @@
 * Background for the "new" items in the inventory window
 * Item tiles for each "new" item slot in the inventory window
 
+```basic_interface/quickslot```
+* Background for the small hotkey window (quickslot)
+
 ```basic_interface/skill_(botbar|upbar)_(left|mid|right).bmp```
 * Top (```upbar```) and bottom (```botbar```) borders for the skill window.
 * CAUTION: It appears you cannot skin the side borders of the skill window.
