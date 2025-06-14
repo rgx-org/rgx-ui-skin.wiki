@@ -59,6 +59,11 @@
 * ```_b``` suffix is used for what is displayed in that chat tab
 * ```2``` is used for hover, while no digit is used for base/non-hover state 
 
+```basic_interface/btn_(out|over|press)_(left|mid|right).bmp```
+* Dynamic text generated button sprites
+* ```out``` is normal state, ```over``` is hover over state, and ```press``` is clicked state
+* ```left```, ```mid``` and ```right``` are the 6 pixels for each accordingly.
+
 ```basic_interface/btnbar_(left|mid|right)X.bmp```
 * Bottom border of the Inventory and Game Settings windows
   * No trailing number is for:
@@ -101,6 +106,9 @@
 ```basic_interface/gzeblue_(left|mid|right).bmp```
 * HP/SP progress bar for actual value in the Basic Information window
 * Edge-most 4 pixels. ```mid``` is the middle single column of pixels which is stretched to fill.
+
+```basic_interface/item_invert.bmp```
+* This is the background for the sprite that is shown to "highlight" the available equipment slot when dragging and piece of gear.
 
 ```basic_interface/itemwin_(left|right).bmp```
 * Background for the inventory window and shop windows: left-side and right-side
