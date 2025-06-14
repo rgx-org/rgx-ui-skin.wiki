@@ -5,13 +5,19 @@
 ```btn_resize.bmp```
 * Window resize handle shown in bottom right of resizable windows
 
-```btn_(apply|)(_a|_b).bmp```
+```btn_(<buttonname>)(_a|_b).bmp```
 * Common buttons
 * No suffix is the normal state, ```_a``` suffix is the hover state, ```_b``` suffix is the click state
-* ```apply``` is the apply button in the skill window
-* ```close``` is the close button in the settings window
-* ```reset``` is the reset button in the skill window
-* 
+* ```<buttonname>``` list of buttons:
+  * ```apply``` is the apply button in the skill, and some other windows
+  * ```cancel``` is the button to cancel an action/window
+  * ```close``` is the close button in the settings window
+  * ```disband``` is the button for disbanding a guild in the guild window
+  * ```edit``` is the button to change the guild emblem
+  * ```ok``` is the general confirmation button
+  * ```reset``` is the reset button in the skill window
+  * ```send``` is the button to apply/update the guild announcement
+  * ```use``` is the button to use a guild skill
 
 ```colorchip.bmp```
 * Basic palette for some UI elements
