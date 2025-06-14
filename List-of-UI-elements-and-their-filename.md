@@ -178,6 +178,11 @@
 * Pull down button sprites
 * ```a``` is normal state, ```b``` is hover and ```c``` is click.
 
+```guild_helper/(btn_|create_guild)(help|ok)(_a|_b).bmp```
+* Buttons in the guild window when you are not in any guild. Little window that has 3 buttons: help, create, cancel (called ok).
+* ```btn_``` prefix is for the ```help``` and ```ok``` button
+* Non-suffix is the normal state, ```_a``` suffix is for the hover, and ```_b``` is for the click state.
+
 ```inventory/itemwin_(mid|new)_lock```
 * Background for items in the "fav" tab. ```mid``` is the default background, while ```new``` is used for new items.
 
