@@ -1,5 +1,5 @@
-The fastest way I've found to edit the button templates is:
-Normal state:  
+The fastest way I've found to edit the button templates is:  
+### Normal state
 * Open template and configure layers for normal state: (New hover off, clicked text off, text on)
 * Right click Text layer -> Edit text on canvas
 * CTRL+A then type new button text
@@ -9,12 +9,12 @@ Normal state:
 * Make sure RGB format is set to 24 bit (R8 G8 B8)
   * To make subsequent exports faster, after selecting 24bit click Save Settings
 * Press ALT+E
-Hover state:  
+### Hover state
 * Continuing from above, turn on New Hover layer
 * Press CRTL+Shift+E for export window, change "a" to "b" in the filename and press Enter (and press Enter again to replace)
   * Fastest way to do this is to press Right arrow once, then backspace, then b, then Enter, then Enter once again
 * Press ALT+L (to load setting), wait 1/2-1 second to make sure the setting loads, then press ALT+E
-Clicked state:  
+### Clicked state
 * Continuing from above, turn off Text layer, turn on Clicked text layer
 * Right click Clicked text layer -> Edit text on canvas
 * CTRL+A then type new button text
