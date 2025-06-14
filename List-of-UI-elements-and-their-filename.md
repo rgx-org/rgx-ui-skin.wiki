@@ -183,6 +183,13 @@
 * ```plus``` is zoom in
 * ```viewon``` is the "world map" button.
 
+```shortcut/btn_(minus|plus)_(norm|over|press|disable).bmp```
+* Buttons to show/hide the extra hotkey/shortcut rows
+* ```minus``` is to remove a row (normally up arrow), ```plus``` is to add a row (normally down arrow)
+* ```norm``` is the normal state, ```over``` is the hover over state, ```press``` is the clicked state, and ```disable``` is the one few occasion where the button can be in a disabled state.
+
+```shortcut/shortcut_frame.bmp```
+* This is the background for the hotkey/shortcut bar/window.
 
 ```renewalparty/img_friend(1|2).bmp```
 * Background overlay pictures used in the friend window.
