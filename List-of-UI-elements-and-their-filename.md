@@ -5,6 +5,14 @@
 ```btn_resize.bmp```
 * Window resize handle shown in bottom right of resizable windows
 
+```btn_(apply|)(_a|_b).bmp```
+* Common buttons
+* No suffix is the normal state, ```_a``` suffix is the hover state, ```_b``` suffix is the click state
+* ```apply``` is the apply button in the skill window
+* ```close``` is the close button in the settings window
+* ```reset``` is the reset button in the skill window
+* 
+
 ```colorchip.bmp```
 * Basic palette for some UI elements
 * Documented here: [[colorchip.bmp]]
