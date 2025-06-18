@@ -7,6 +7,7 @@ The fastest way I've found to edit the button templates is:
 * Click the center align button (vertical middle button)
 * Press CTRL+Shift+E to export, change filename to correct number/variant (e.g. esc_01a.bmp), then press Enter (and press Enter again to replace)
 * Make sure RGB format is set to 24 bit (R8 G8 B8)
+  * Ensure compatibility option for color space is unchecked.
   * To make subsequent exports faster, after selecting 24bit click Save Settings
 * Press ALT+E
 ### Hover state
