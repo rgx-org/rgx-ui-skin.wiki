@@ -200,6 +200,7 @@
 ```menu_icon/bg_menu.tga```
 * This is the background sprite/texture uses behind the _button menu_ that shows below the Basic Information window
 * This image supports partial transparency
+* CAUTION: This file is only read in the GRF (or the data folder override), not in the skin folder
 
 ```minimap/i_(mini|minus|object|plus|viewon)_(1|2|3).bmp```
 * Buttons in the minimap window
