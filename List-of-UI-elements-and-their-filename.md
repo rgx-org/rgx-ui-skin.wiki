@@ -192,6 +192,14 @@
 ```inventory/bt_sort(_over|_press)```
 * Button used for sorting inventory. Has hover (```_over```) and pressed (```_press```) states.
 
+```menu_icon/bt_menu_(new|close)_(normal|over|press).bmp```
+* Long button below the Basic Information window that shows/hides the _button menu_ that show/hide the other windows (like skills, inventory, etc.)
+* This button has three main states (in addition to the usual hover/click states): ```new``` for when the _button menu_ is collapsed and there is a new action to be had in one of the other windows (e.g. new stat points available, or new job points available, or new item) where upon clicking will show the _button menu_, ```close``` for when the _button menu_ is open and clicking will collapse the button menu, and finally the normal state for when the _button menu_ is collapsed and there is no new action where upon clicking will show the menu.
+* ```normal``` is the default state, ```over``` is the state for when you hover, and ```press``` is the clicked state.
+
+```menu_icon/bg_menu.tga```
+* This is the background sprite/texture uses behind the _button menu_ that shows below the Basic Information window
+* This image supports partial transparency
 
 ```minimap/i_(mini|minus|object|plus|viewon)_(1|2|3).bmp```
 * Buttons in the minimap window
