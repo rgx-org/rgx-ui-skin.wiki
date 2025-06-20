@@ -33,7 +33,7 @@
 8. Background of exp bars
 9. Exp bars
 10. Outline around pull down menus (top, left, bottom straight pixels only. does not include the rounded corners)
-11. ??
+11. Trade window - item list background when locked/confirmed the trade
 12. These items:
     * Background of guild tabs themselves
     * Border of the grids in the guild tabs
@@ -46,7 +46,7 @@
         * BM [left, right, bottom]
         * Some message boxes [left, right, bottom]
     * The little line on the left that connects the tab bar to the bottom in the "Command list" window 
-13. Trade window - item list background when locked/confirmed the trade
+13. ??
 14. ??
 15. ??
 16. Background of the Equipped comparison card window
