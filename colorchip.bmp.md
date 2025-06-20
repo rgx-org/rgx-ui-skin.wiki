@@ -16,25 +16,25 @@
     * Items/skill description windows
     * Pull down menus
     * Quantity window when purchasing from shop (the frames are large though, so this is only small strip in the middle)
-1. These items:
+2. These items:
     * Party members in the party window on hover
     * Outline around items in the command list on hover
     * Selected *enabled* item in skill window
     * Selected item in shop
     * Free text selection background. (When you select text with click and drag or CTRL+A)
     * Missing emblem in guild window (and also transparency background for transparent emblems maybe?)
-1. These items:
+3. These items:
     * Selected *disabled* skill in skill window
     * Background of the tab bar in guild window
-1. Selected passive skill in skill window
-1. ??
-1. ??
-1. Outline around exp bars
-1. Background of exp bars
-1. Exp bars
-1. Outline around pull down menus (top, left, bottom straight pixels only. does not include the rounded corners)
-1. ??
-1. These items:
+4. Selected passive skill in skill window
+5. ??
+6. ??
+7. Outline around exp bars
+8. Background of exp bars
+9. Exp bars
+10. Outline around pull down menus (top, left, bottom straight pixels only. does not include the rounded corners)
+11. ??
+12. These items:
     * Background of guild tabs themselves
     * Border of the grids in the guild tabs
     * Background of the alliances and antagonists lists
@@ -46,8 +46,8 @@
         * BM [left, right, bottom]
         * Some message boxes [left, right, bottom]
     * The little line on the left that connects the tab bar to the bottom in the "Command list" window 
-1. ??
-1. ??
-1. ??
-1. Background of the Equipped comparison card window
-1. Background of the FAV tab in Inventory window (like 1. it is the L shaped border thing)
+13. Trade window - item list background when locked/confirmed the trade
+14. ??
+15. ??
+16. Background of the Equipped comparison card window
+17. Background of the FAV tab in Inventory window (like 1. it is the L shaped border thing)
