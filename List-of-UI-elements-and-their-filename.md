@@ -211,6 +211,10 @@
 * ```plus``` is zoom in
 * ```viewon``` is the "world map" button.
 
+```renewalparty/img_friend(1|2).bmp```
+* Background overlay pictures used in the friend window.
+* ```1``` is the image in the top right, and ```2``` is the image used in the bottom right.
+
 ```shortcut/btn_(minus|plus)_(norm|over|press|disable).bmp```
 * Buttons to show/hide the extra hotkey/shortcut rows
 * ```minus``` is to remove a row (normally up arrow), ```plus``` is to add a row (normally down arrow)
@@ -219,7 +223,18 @@
 ```shortcut/shortcut_frame.bmp```
 * This is the background for the hotkey/shortcut bar/window.
 
-```renewalparty/img_friend(1|2).bmp```
-* Background overlay pictures used in the friend window.
-* ```1``` is the image in the top right, and ```2``` is the image used in the bottom right.
+```tipbox/```
+* CAUTION: This folder is only read by the GRF (or data folder override)
+
+```tipbox/tipboxbg.bmp```
+* The background image for the left-hand side.
+
+```tipbox/bg_tipbox.bmp```
+* The background image for the right-hand side.
+
+```tipbox/bt_arrow(l|r)_(off|on).bmp```
+* The pagination arrows at the bottom of the page
+* ```l``` is for the left/prev arrow and ```r``` is for the right/next arrow
+* ```off``` is for when there are no more pages in that direction and ```on``` is the sprite shown when there are more pages available in that direction
+* There are no states for these buttons other than "pages available" or not as above.
 
