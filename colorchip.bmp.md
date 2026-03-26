@@ -51,3 +51,7 @@
 15. ??
 16. Background of the Equipped comparison card window
 17. Background of the FAV tab in Inventory window (like 1. it is the L shaped border thing)
+18. ??
+19. Hotkey hover 'background'
+20. Selected item in pulldown box.
+21. Hover item in pulldown box.
